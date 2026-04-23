@@ -3,7 +3,6 @@
 import random;
 def generar(limite):
     numerosRan = []
-    numerosRan.append()
     for count in range(limite):
         numero = random.randint(1,100)
         numerosRan.append(numero)
@@ -12,7 +11,7 @@ def generar(limite):
 def buscar(x, limite):
     coin = 0
     aleatorios = generar(limite)
-    for numero in generar(limite):
+    for numero in aleatorios:
         if(numero==x): coin+=1
     return {"mensaje":f"Numero de coincidencias para (x) es de: {coin}", "resultado":aleatorios}
 
